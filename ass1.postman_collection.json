@@ -1,0 +1,530 @@
+{
+  "info": {
+    "_postman_id": "de32d0a0-e1fe-401d-9eee-4636dbc3ff3a",
+    "name": "ass1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "21827977"
+  },
+  "item": [
+    {
+      "name": "/city -get all list",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=city&limit=50&offset=0",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "city"
+            },
+            {
+              "key": "limit",
+              "value": "50"
+            },
+            {
+              "key": "offset",
+              "value": "0"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/city/{id}  - single record by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=city&id=1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "city"
+            },
+            {
+              "key": "id",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/city -create new record",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"Locality_C\": \"B01\",\r\n  \"Residential\": \"50\",\r\n  \"Commercial\": 0,\r\n  \"Vacant_Land\": \"11\",\r\n  \"ARV_Total\": \"80650\",\r\n  \"Annual Rates\": \"20788.90\",\r\n  \"Outstanding\": \"23479.70\",\r\n  \"No.Of Ratepayer\": \"27\",\r\n  \"Last_update\": \"2025-12-31\",\r\n  \"Zone_Code\": \"MK7\",\r\n  \"Remark\": \"\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=city&limit=50&offset=0",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "city"
+            },
+            {
+              "key": "limit",
+              "value": "50"
+            },
+            {
+              "key": "offset",
+              "value": "0"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/city/{id} -update record by id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"Residential\": \"25\",\r\n  \"Commercial\": \"5\",\r\n  \"ARV_Total\": \"50,000\",\r\n  \"Zone_Code\": \"MK8\",\r\n  \"Remark\": \"\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=city&id=60",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "city"
+            },
+            {
+              "key": "id",
+              "value": "60"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/city/{id} -delete record by id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=city&id=60",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "city"
+            },
+            {
+              "key": "id",
+              "value": "60"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/locality -get all list",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=locality&limit=50&offset=0",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "locality"
+            },
+            {
+              "key": "limit",
+              "value": "50"
+            },
+            {
+              "key": "offset",
+              "value": "0"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/locality/{id}  - single record by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=parcel&id=1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "parcel"
+            },
+            {
+              "key": "id",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/locality-create new record",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"Locality_C\": \"Z99\",\r\n  \"Locality_N\": \"New Locality Name\",\r\n  \"Road_Name\": \"Jalan Contoh\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=locality&id=100",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "locality"
+            },
+            {
+              "key": "id",
+              "value": "100"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/locality/{id} -update record by id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"Locality_N\": \"Updated Locality Name\",\r\n  \"Road_Name\": \"Jalan Baharu\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=locality&id=100",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "locality"
+            },
+            {
+              "key": "id",
+              "value": "100"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/locality/{id} -delete record by id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=locality&id=100",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "locality"
+            },
+            {
+              "key": "id",
+              "value": "100"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/parcel get all list",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=parcel&limit=50&offset=0",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "parcel"
+            },
+            {
+              "key": "limit",
+              "value": "50"
+            },
+            {
+              "key": "offset",
+              "value": "0"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/parcel/{id} Single record by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?id=1&resource=parcel",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "1"
+            },
+            {
+              "key": "resource",
+              "value": "parcel"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/parcel Create new record",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"GENAMAP_TA\": \"0101200300999\",\r\n  \"LAST_UPDAT\": \"2025-01-01\",\r\n  \"DIVISION\": \"01\",\r\n  \"LAND_DISTR\": \"012\",\r\n  \"BLOCK_SECT\": \"003\",\r\n  \"LOT_NO_LAB\": \"999\",\r\n  \"PARENT_UPI\": null,\r\n  \"LAND_CATEG\": null,\r\n  \"REMARKS\": null,\r\n  \"SHAPE_AREA\": \"500.000000000\",\r\n  \"SHAPE_LEN\": \"100.000000000\",\r\n  \"Link\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=parcel&id=5000",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "parcel"
+            },
+            {
+              "key": "id",
+              "value": "5000"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/parcel/{id} Update record by id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"LAST_UPDAT\": \"2025-12-31\",\r\n  \"REMARKS\": \"Updated parcel information\",\r\n  \"SHAPE_AREA\": \"750\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=parcel&id=4050",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "parcel"
+            },
+            {
+              "key": "id",
+              "value": "4050"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/parcel/{id} -delete record by id Copy",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/ass1/api/index.php?resource=parcel&id=4050",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ass1",
+            "api",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "resource",
+              "value": "parcel"
+            },
+            {
+              "key": "id",
+              "value": "4050"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
